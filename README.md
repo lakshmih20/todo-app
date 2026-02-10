@@ -1,3 +1,36 @@
+
+# Todo App
+
+This is a simple Todo application built to help users manage their daily tasks efficiently. You can add, edit, delete, and mark tasks as completed.
+
+## Tech Stack
+
+- **React**: UI library for building interactive interfaces
+- **Vite**: Fast build tool and development server
+- **JavaScript (JSX)**: Application logic and UI
+- **ESLint**: Linting and code quality
+
+## Getting Started
+
+Clone the repository and run the app locally:
+
+```bash
+git clone https://github.com/lakshmih20/todo-app.git
+cd todo-app
+npm install
+npm run dev
+```
+
+## Features
+
+- Add, edit, delete todos
+- Mark tasks as completed
+- Responsive UI
+
+---
+
+Below is the original template information:
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
